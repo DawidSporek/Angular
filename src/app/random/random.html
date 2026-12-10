@@ -1,0 +1,8 @@
+<div style="border: 1px solid #ccc; padding: 12px; margin: 8px 0;">
+  <p>Zakres: <strong>1 – {{ max }}</strong> (próg: {{ 0.5 * max }})</p>
+  <p>Wylosowana liczba: <strong>{{ currentNumber }}</strong></p>
+  <button type="button" (click)="generateNumber()">Losuj nową liczbę</button>
+  <p [style.color]="isLowOrHalf ? 'green' : 'red'">
+    {{ comment }}
+  </p>
+</div>
