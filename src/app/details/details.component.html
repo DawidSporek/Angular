@@ -1,0 +1,12 @@
+@if (locationData) {
+  <h2>Dane meteorologiczne: {{ locationData.name }}</h2>
+  <ul>
+    <li>Temperatura: {{ locationData.temperature }} °C</li>
+    <li>Wilgotność: {{ locationData.humidity }} %</li>
+    <li>Ciśnienie: {{ locationData.pressure }} hPa</li>
+  </ul>
+} @else {
+  <p>Nie znaleziono danych dla wybranej lokalizacji.</p>
+}
+
+<a routerLink="">Powrót do listy</a>

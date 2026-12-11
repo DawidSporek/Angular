@@ -1,11 +1,11 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 import { Random } from './random/random';
 import { List } from './list/list';
-
+import { RouterOutlet, RouterLink } from '@angular/router';
 @Component({
-  imports: [RouterOutlet, Random, List],
   selector: 'app-root',
+  standalone: true,
+  imports: [RouterOutlet, RouterLink, Random, List],
   styleUrl: './app.css',
   templateUrl: './app.html',
 })

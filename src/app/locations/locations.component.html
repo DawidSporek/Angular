@@ -1,0 +1,8 @@
+<h2>Lista lokalizacji</h2>
+<ul>
+  @for (loc of locations; track loc.id) {
+    <li>
+      <a [routerLink]="['/details', loc.id]">{{ loc.name }}</a>
+    </li>
+  }
+</ul>
